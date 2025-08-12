@@ -1,0 +1,7 @@
+classes/
+*.class
+*.war
+*.log
+.idea/
+.vscode/
+.DS_Store

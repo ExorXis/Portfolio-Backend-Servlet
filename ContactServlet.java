@@ -43,7 +43,7 @@ public class ContactServlet extends HttpServlet{
         
             // Establish connection
             Connection conn = DriverManager.getConnection(
-                "jdbc:mysql://localhost:3306/portfolio_db", "root", "Admin@123"
+                "jdbc:mysql://localhost:3306/portfolio_db", "username", "password"
             );
             System.out.println("Database Connected");
         
